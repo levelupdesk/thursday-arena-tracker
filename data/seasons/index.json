@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T13:03:29.021Z",
-  "last_checked": "2026-12-07T13:03:29.021Z",
+  "generated_at": "2026-12-08T03:01:19.197Z",
+  "last_checked": "2026-12-08T03:01:19.197Z",
   "current": {
     "number": 6,
     "state": "active",
@@ -45,7 +45,7 @@
       "starts_at": "2026-10-03T07:00:00Z",
       "ends_at": null,
       "first_snapshot": "2026-10-03T07:11:17.602Z",
-      "last_snapshot": "2026-12-07T13:03:29.607Z"
+      "last_snapshot": "2026-12-08T03:01:19.751Z"
     }
   ]
 }
